@@ -53,6 +53,25 @@ This mod is a plugin of Simple Voice Chat which adds radio communication over fr
 
 See the [roadmap](https://github.com/CodinGlitch/SimpleRadio/wiki/Roadmap) to find out each features' progress and development priority!
 
+## Integrations
+❌ - Unimplemented
+✅ - Implemented
+❓ - In Progress
+
+| Mod  | Status | Details                                                                                                |
+|---|--------|--------------------------------------------------------------------------------------------------------|
+| Create  | ✅      | Some blocks work on contraptions (although somewhat buggy)                                                                |
+| Create: Aeronautics/Sable  | ✅      | Blocks retain their position in assemblies; fast velocities can cause disconnections                                                              |
+| Valkyrien Skies  | ✅      | Blocks retain their position in ships                                                                                  |
+| Voice Chat Interaction  | ✅      | Sculk blocks react to transmissions/speakers                                    |
+| Vibrative Voice  | ✅      | Sculk blocks/warden react to transmissions/speakers                                           |
+| CC: Tweaked  | ✅      | Computers can connect to blocks and transmit/handle data                                                 |
+| Etched  | ❓      | Has issues with listening to discs                                           |
+| Audio Player                 | ✅        | Discs through Audio Player are heard by microphones                                                                                                          |
+| Curios/Trinkets  | ✅      | Transceiver can be equipped in a curio/trinket slot                                                       |
+
+<br>
+
 Check the [wiki](https://github.com/CodinGlitch/SimpleRadio/wiki) for more information on the features of the mod!
 
 ## Supported Versions and Mod Loaders
@@ -60,12 +79,12 @@ Check the [wiki](https://github.com/CodinGlitch/SimpleRadio/wiki) for more infor
 ✅ - Supported
 ❓ - Untested
 
-| Loader       | 1.18.X | 1.19.X | 1.20.1 | 1.20.4 | 1.21.1 |
-|--------------|--------|--------|--------|--------|--------|
-| **Fabric**   | ❌      | ✅      | ✅      | ✅       | ❌       |
-| **Quilt**    | ❓      | ❓      | ❓      | ❓       | ❓       |
-| **Forge**    | ❌      | ✅      | ✅      | ✅       | ❌       |
-| **NeoForge** | ❌      | ✅      | ✅      | ✅       | ❌       |
+| Loader       | 1.18.X | 1.19.X | 1.20.1 | 1.20.4 | 1.21.1 | 26.1  |
+|--------------|--------|--------|--------|--------|--------|---|
+| **Fabric**   | ❌      | ✅      | ✅      | ✅       | ✅       | ❌ |
+| **Quilt**    | ❓      | ❓      | ❓      | ❓       | ❓       | ❌ |
+| **Forge**    | ❌      | ✅      | ✅      | ✅       | ✅       | ❌ |
+| **NeoForge** | ❌      | ✅      | ✅      | ✅       | ✅       | ❌ |
 
 
 <br>
